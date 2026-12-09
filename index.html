@@ -13,7 +13,9 @@
 <body>
 
 <header class="top">
-  <a class="brand" href="#top">Living Waters <span>Therapies</span></a>
+  <a class="brand" href="#top" aria-label="Living Waters Therapies home">
+    <img src="https://livingwaterstherapies.ca/wp-content/uploads/2022/02/livingwaterslogo.jpeg" alt="Living Waters Therapies" onerror="this.replaceWith(document.createTextNode('Living Waters Therapies'))">
+  </a>
   <div class="top-actions">
     <a class="phone" href="tel:4164692100">416 469-2100</a>
     <a class="btn btn-sm" href="#book">Book a consult</a>
@@ -98,7 +100,10 @@
 
   <!-- PRACTITIONER -->
   <section class="who-you reveal" id="practitioner">
-    <div class="portrait ph" aria-hidden="true">Practitioner photo</div>
+    <div class="portrait ph">
+      <span>Practitioner photo</span>
+      <img src="images/practitioner.jpg" alt="Your practitioner at Living Waters Therapies" onerror="this.remove()">
+    </div>
     <div>
       <h2>Meet your practitioner</h2>
       <p class="ph">[Add name, credentials, years of practice and a short, personal note about their approach.]</p>
