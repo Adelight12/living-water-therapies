@@ -103,6 +103,14 @@ blockquote{font-family:var(--display);font-size:1.35rem;line-height:1.4;margin-b
 .who-you{display:grid;grid-template-columns:.7fr 1.3fr;gap:3rem;align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:var(--r) var(--r) 50% 50%;display:grid;place-items:center;text-align:center;background:var(--mist)}
 
+/* team */
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1.5rem;margin-top:2.5rem}
+.team-grid figure{padding:0;border:0;background:none;border-radius:0}
+.team-grid img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:var(--r) var(--r) 50% 50%;
+  background:var(--mist);transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.team-grid figure:hover img{transform:translateY(-6px);box-shadow:0 18px 40px rgba(16,52,58,.18)}
+.team-grid figcaption{display:inline-block;margin-top:.9rem;font-size:.95rem}
+
 /* placeholders */
 .ph{background:repeating-linear-gradient(135deg,rgba(241,205,198,.45) 0 10px,rgba(241,205,198,.25) 10px 20px);border-radius:8px;padding:.1rem .45rem;font-style:normal}
 blockquote.ph,p.ph{padding:.5rem .8rem}
